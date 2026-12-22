@@ -4,8 +4,8 @@ id: dac                        # short id, lower case; ids of papers start with 
 short: DAC
 name: Design Automation Conference
 edition_word: conference       # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/DAC_atlas
-site: https://zebozebo702.github.io/DAC_atlas/
+repo: https://github.com/ATLAS-science/DAC_atlas
+site: https://atlas-science.github.io/DAC_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at DAC (the ACM/IEEE Design Automation
   Conference, now also called the Chips to Systems Conference), the oldest and largest conference on
