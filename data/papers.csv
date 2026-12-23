@@ -9552,7 +9552,7 @@ edition,year,kind,title,people,session,track,programme
 63,2026,paper,RL4HDL: Code Diversity Guided FPGA Logic Synthesis Compiler Testing Via Reinforcement Learning,Zhihao Xu; Hui Zeng; Hui Li; Qian Ma; Furui Zhan; Shikai Guo,,,dac2026.txt
 63,2026,paper,Delay-Constrained Area Optimisation Using SAT-Based Local Improvement,Franz-Xaver Reichl; Christoph Scholl,,,dac2026.txt
 63,2026,paper,"TransSyn: Scalable, Area-Oriented Transistor Network Synthesis via Cut-Based Mapper with SAT-Based Refinement",Jiun-Cheng Tsai; Wei-Min Hsu; Hsuan-Ming Huang; Jen-Hang Yang; Heng-Liang Huang; Yen-Ju Su; Charles H.-P. Wen,,,dac2026.txt
-63,2026,paper,Shared Logic Unleashed: Multiple-Node Boolean Optimization for Next-Gen Synthesis,Alessandro Tempia Calvino; Anubhaw Xess; Anika Prasad; Jacob Minz; Eleonora Testa; Walter Lau Neto; Alan Mishchenko; Giovanni De Micheli; Patrick Vuillod; Luca Amaru,,,dac2026.txt
+63,2026,paper,Shared Logic Unleashed: Multiple-Node Boolean Optimization for Next-Gen Synthesis,Alessandro Tempia Calvino; Anubhaw Xess; Anika Prasad; Jacob Minz; Eleonora Testa; Walter Lau Neto; Alan Mishchenko; Giovanni De Micheli; Patrick Vuillod; Luca G. Amarù,,,dac2026.txt
 63,2026,paper,Dynamic-Cost Area Recovery for Fracturable LUT-Based FPGAs,Xianfeng Cao; Jiangnan Li; Lingli Wang,,,dac2026.txt
 63,2026,paper,Bident: Optical Logic Synthesis via Optimal Configuration of Binary-Combiner Trees,Jun-Wei Liang; Iris Hui-Ru Jiang; Kai-Hsiang Chiu,,,dac2026.txt
 63,2026,paper,Duplication-Aware Retiming and Cell Interface Redesign for Superconductor Circuit Minimization,Panagiotis Papanikolaou; Alex Vanasse; Haoran Jin; Georgios Tzimpragos; Jennifer Volk,,,dac2026.txt
