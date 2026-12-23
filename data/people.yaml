@@ -21,6 +21,8 @@ same:
   - {ids: [name:steve-golson-dblphaxdd, name:steve-golson], confidence: high, evidence: "speaker or chair 'Steve Golson' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
   - {ids: [name:vassilios-gerousis-dblphaxgjhg, name:vassilios-gerousis], confidence: high, evidence: "speaker or chair 'Vassilios Gerousis' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
   - {ids: [name:william-j-herman-dblpdgxbajhb, name:william-herman], confidence: high, evidence: "speaker or chair 'William Herman' printed without a dblp id; the only DAC author with this name, and dblp has no namesake"}
+  # One person with two dblp ids.
+  - {ids: [name:luca-g-amaru-dblpbcjxhhbj, name:luca-amaru-dblpeeixhbfj], confidence: high, evidence: "dblp has split one person in two (129/7719 and 448/7159); the DAC 2026 paper printed 'Luca Amaru' is written with E. Testa, W. Lau Neto, P. Vuillod, A. Mishchenko and G. De Micheli, all of them regular co-authors of Luca G. Amarù; confirmed by the atlas owner 2026-12-23"}
 different: []
 
 info:
